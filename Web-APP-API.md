@@ -16,7 +16,3 @@ The list of endpoints provided by industrial-iot are:
 * verifyEmailApi
 * resetOutTokenApi
 * synchardchangesApi
-- [Subpage 1](Subpage-1)
-- [Subpage 2](Subpage-2)
-  - [Subpage 2.1](Subpage-2.1)
-- [Subpage 3](Subpage-3)
