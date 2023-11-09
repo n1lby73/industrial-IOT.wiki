@@ -51,9 +51,7 @@ function submitForm() {
         password: password
     };
 
-    fetch('https://industrialiot.onrender.com/api/loginapi
-***
-', {
+    fetch('https://industrialiot.onrender.com/api/loginapi', {
         method: 'POST',
         headers: {
             'Content-Type': 'application/json'
@@ -66,4 +64,5 @@ function submitForm() {
 
     return false;
 }
+
 ```
