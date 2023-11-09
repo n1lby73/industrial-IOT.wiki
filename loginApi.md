@@ -67,3 +67,13 @@ function submitForm() {
 ```
 
 # Output
+
+on making this request, you'll be presented with two token:
+
+* Access token
+* Refresh token
+
+# Access Token
+
+This token can only be used to access all other route and due to security reasons has a very very small lifespan, now in other to not give user a bad experience, you'll have to store your refresh token securely and use them in generating a new access token till the lifespan of the refresh token is due
+* _check out how to generate new access token [here]()_
