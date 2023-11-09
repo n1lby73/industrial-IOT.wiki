@@ -1,18 +1,18 @@
 The list of endpoints provided by industrial-iot are:
 
-api.add_resource(queryApi, '/api/query', '/api/query/')
-api.add_resource(loginApi, '/api/login', '/api/login/')
-api.add_resource(usersApi, '/api/users', '/api/users/')
-api.add_resource(deleteApi, '/api/delete', '/api/delete/')
-api.add_resource(logOutApi, '/api/logout', '/api/logout/')
-api.add_resource(genOtpApi, '/api/genotp', '/api/genotp/')
-api.add_resource(pinStatusApi, '/api/status', '/api/status/')
-api.add_resource(registerApi, '/api/register', '/api/register/')
-api.add_resource(refreshApi, '/api/refreshjwt', '/api/refreshjwt/')
-api.add_resource(updatePinApi, '/api/updatepin', '/api/updatepin/')
-api.add_resource(updateRoleApi, '/api/updaterole', '/api/updaterole/')
-api.add_resource(syncEmergencyApi, '/api/emergency', '/api/emergency/')
-api.add_resource(resetPasswordApi, '/api/resetpass', '/api/resetpass/')
-api.add_resource(verifyEmailApi, '/api/verifyemail', '/api/verifyemail/')
-api.add_resource(resetOutTokenApi, '/api/resetouttoken', '/api/resetouttoken/')
-api.add_resource(synchardchangesApi, '/api/synchardchanges', '/api/synchardchanges/')
+queryApi
+loginApi
+usersApi
+deleteApi
+logOutApi
+genOtpApi
+pinStatusApi
+registerApi
+refreshApi
+updatePinApi 
+updateRoleApi 
+syncEmergencyApi
+resetPasswordApi
+verifyEmailApi
+resetOutTokenApi
+synchardchangesApi
