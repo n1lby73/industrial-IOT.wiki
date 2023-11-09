@@ -58,11 +58,12 @@ function submitForm() {
         },
         body: JSON.stringify(formData)
     })
-    .then(response => response.json())
-    .then(data => handleApiResponse(data))
-    .catch(error => handleApiError(error));
+    .then()
+    .then()
+    .catch();
 
     return false;
 }
-
 ```
+
+# Output
