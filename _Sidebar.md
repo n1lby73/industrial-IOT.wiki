@@ -1,7 +1,7 @@
 **Web App API**
 
 * [queryApi]()
-* [loginApi]()
+* [loginApi](https://github.com/n1lby73/industrial-IOT/wiki/loginApi)
 * [usersApi]()
 * [deleteApi]()
 * [logOutApi]()
