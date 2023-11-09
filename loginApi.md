@@ -1,4 +1,4 @@
-This endpoint as named is used to create a login portal for every user to login to in order to access the platform and manipulate the state of the three phase electric motor connected to the esp32 micro-controller
+The purpose of this endpoint is to enable users to access the platform and assert full control over the state of the three-phase electric motor connected to the ESP32 microcontroller through a secure login portal.
 
 # Usage
 
@@ -75,5 +75,6 @@ on making this request, you'll be presented with two token:
 
 # Access Token
 
-This token can only be used to access all other route and due to security reasons has a very very small lifespan, now in other to not give user a bad experience, you'll have to store your refresh token securely and use them in generating a new access token till the lifespan of the refresh token is due
+To access all other routes, you must use a specific token. However, due to security reasons, this token has an extremely short lifespan. It is, therefore, imperative that you securely store your refresh token and use it to generate a new access token before the refresh token expires. Failure to do so will result in an interrupted experience for the user.
+
 * _check out how to generate new access token [here]()_
