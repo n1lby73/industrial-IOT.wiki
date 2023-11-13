@@ -7,7 +7,7 @@
 * [logOutApi]()
 * [genOtpApi]()
 * [pinStatusApi]()
-* [registerApi]()
+* [registerApi](https://github.com/n1lby73/industrial-IOT/wiki/registerApi)
 * [refreshApi]()
 * [updatePinApi]() 
 * [updateRoleApi]() 
