@@ -8,7 +8,7 @@
 * [genOtpApi]()
 * [pinStatusApi]()
 * [registerApi](https://github.com/n1lby73/industrial-IOT/wiki/registerApi)
-* [refreshApi]()
+* [refreshApi](https://github.com/n1lby73/industrial-IOT/wiki/registerApi)
 * [updatePinApi]() 
 * [updateRoleApi]() 
 * [syncEmergencyApi]()
