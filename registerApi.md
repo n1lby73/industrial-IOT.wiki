@@ -118,5 +118,6 @@ on error:
     "Error": "Failed to create user", "Details": str(e)
 }
 ```
-**_note: str(e) is a palce holder for other error info the endpoint would return, so never _**
-* _check out how to generate new access token [here]()_
+**_note: str(e) is a palce holder for other error info the endpoint would return, so never expect str(e) as a result_**
+
+how to use the [token]() or generate a [new otp]() in cases of expired token
