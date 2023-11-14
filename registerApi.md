@@ -7,7 +7,9 @@ to make a request to the register route:
 
 * **Request method ==>** `post`
 
-* **Data ==>** `{"email": "usersEmail@email.com", "username": "users username", "password": "users Password"}`
+* **Data ==>** `{
+                     "email": "usersEmail@email.com", "username": "users username", "password": "usersPassword"
+}`
 
 * **Endpoint ==>** `https://industrialiot.onrender.com/api/register`
 
