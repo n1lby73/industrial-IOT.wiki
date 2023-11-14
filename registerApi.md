@@ -104,13 +104,19 @@ function handleRegistrationResponse(data) {
 
 # Output
 
-on making this request, you'll be presented with two token:
+on success:
 
-* Access token
-* Refresh token
+```
+{
+    "Sucess": "new user created and otp sent to mail"
+}
+```
+on error:
 
-# Access Token
-
-To access all other routes, you must use a specific token. However, due to security reasons, this token has an extremely short lifespan. It is, therefore, imperative that you securely store your refresh token and use it to generate a new access token before the refresh token expires. Failure to do so will result in an interrupted experience for the user.
-
+```
+{
+    "Error": "Failed to create user", "Details": str(e)
+}
+```
+**_note: str(e) is a palce holder for other error info the endpoint would return, so never _**
 * _check out how to generate new access token [here]()_
