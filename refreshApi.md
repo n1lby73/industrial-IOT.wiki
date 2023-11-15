@@ -62,3 +62,12 @@ function refreshAccessToken() {
     .then()
     .catch();
 }
+
+# Output
+
+```
+{
+    "access_token": "token"
+
+}
+```
