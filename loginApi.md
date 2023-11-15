@@ -6,7 +6,7 @@ To make a request to the login route:
 
 * **Request method ==>** `POST`
 * **Data ==>** `{"email": "usersEmail@email.com", "password": "users Password"}`
-* **Endpoint ==>** `https://industrialiot.onrender.com/api/loginapi`
+* **Endpoint ==>** `https://industrialiot.onrender.com/api/login`
 
 # Example
 
