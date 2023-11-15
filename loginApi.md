@@ -77,7 +77,7 @@ on making this request, you'll be presented with two token:
 
 To access all other routes, you must use a specific token. However, due to security reasons, this token has an extremely short lifespan. It is, therefore, imperative that you securely store your refresh token and use it to generate a new access token before the refresh token expires. Failure to do so will result in an interrupted experience for the user.
 
-* _check out how to generate new access token [here](https://github.com/n1lby73/industrial-IOT/wiki/registerApi)_
+* _check out how to generate new access token [here](https://github.com/n1lby73/industrial-IOT/wiki/refreshApi)_
 
 # Refresh Token
 
@@ -89,4 +89,4 @@ The refresh token should be stored in localstorage or any other possible storage
 }
 ````
 
-so instead of forcing the user for re-authorization, use the stored refresh token to generate a new [access token](https://github.com/n1lby73/industrial-IOT/wiki/registerApi)
+so instead of forcing the user for re-authorization, use the stored refresh token to generate a new [access token](https://github.com/n1lby73/industrial-IOT/wiki/refreshApi)
