@@ -73,20 +73,26 @@ on making this request, you'll be presented with two token:
 * Access token
 * Refresh token
 
-# Access Token
+## sample
+```
+{
+    "msg": "login successful",
+    "token": {
+        "access_token": " access token value",
+        "refresh_token": "refresh token value"
+    }
+}
+```
+Please be aware that to access all other routes, you must use a specific token. It's imperative that you store your refresh token securely and use it to generate a new access token before it expires due to security reasons. Failure to do so will result in an interrupted user experience that nobody wants.
 
-To access all other routes, you must use a specific token. However, due to security reasons, this token has an extremely short lifespan. It is, therefore, imperative that you securely store your refresh token and use it to generate a new access token before the refresh token expires. Failure to do so will result in an interrupted experience for the user.
-
-* _check out how to generate new access token [here](https://github.com/n1lby73/industrial-IOT/wiki/refreshApi)_
-
-# Refresh Token
-
-The refresh token should be stored in localstorage or any other possible storage methods suiting the developers taste in other to easily access it when the Access token is expired. once the access token is timedout, you'll be greeted with:
+You should store the refresh token in local storage or any other storage method that suits your preference to easily retrieve it when the access token is expired. If the access token has timed out, you will receive the following message: 
 
 ```
 {
     "message": "expired token"
 }
-````
+```
 
-so instead of forcing the user for re-authorization, use the stored refresh token to generate a new [access token](https://github.com/n1lby73/industrial-IOT/wiki/refreshApi)
+_same message would be received if the refresh token is expired_
+
+Instead of forcing the user to re-authorize, use the stored refresh token to generate a new [access token](https://github.com/n1lby73/industrial-IOT/wiki/refreshApi).
