@@ -5,7 +5,7 @@
 * [usersApi]()
 * [deleteApi]()
 * [logOutApi]()
-* [genOtpApi]()
+* [genOtpApi](https://github.com/n1lby73/industrial-IOT/wiki/genOtpApi)
 * [pinStatusApi]()
 * [registerApi](https://github.com/n1lby73/industrial-IOT/wiki/registerApi)
 * [refreshApi](https://github.com/n1lby73/industrial-IOT/wiki/refreshApi)
