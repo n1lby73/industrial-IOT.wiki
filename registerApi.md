@@ -15,7 +15,7 @@ To make a request to the register route:
 
 # Example
 
-**HTML Block:**
+### HTML Block:
 
 ```
 <!DOCTYPE html>
@@ -53,7 +53,7 @@ To make a request to the register route:
 ```
 **_Note: for the register route, it is required of the frontend dev to validate that user is inputing the right password by using the password and confirm password method_**
 
-**JS Block:**
+### JS Block:
 
 ```
 function registerUser(event) {
