@@ -122,4 +122,4 @@ on error:
 ```
 **_note: str(e) is a palce holder for other error info the endpoint would return, so never expect str(e) as a result_**
 
-how to utilize the [otp sent]() or generate a [new otp]() in cases of expired token
+how to utilize the [otp sent](https://github.com/n1lby73/industrial-IOT/wiki/verifyemailApi) or generate a [new otp](https://github.com/n1lby73/industrial-IOT/wiki/genOtpApi) in cases of expired token
