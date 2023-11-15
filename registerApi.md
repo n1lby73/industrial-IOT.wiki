@@ -3,7 +3,7 @@ The purpose of this endpoint is to allow users to sign up through the platform a
 
 # Usage
 
-to make a request to the register route:
+To make a request to the register route:
 
 * **Request method ==>** `POST`
 
