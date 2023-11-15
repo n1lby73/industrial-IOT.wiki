@@ -13,6 +13,6 @@
 * [updateRoleApi]() 
 * [syncEmergencyApi]()
 * [resetPasswordApi]()
-* [verifyEmailApi]()
+* [verifyEmailApi](https://github.com/n1lby73/industrial-IOT/wiki/verifyemailApi)
 * [resetOutTokenApi]()
 * [synchardchangesApi]()
