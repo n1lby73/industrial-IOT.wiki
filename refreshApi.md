@@ -3,7 +3,7 @@ The purpose of this endpoint is to allow api consumers be able to retrieve a new
 
 # Usage
 
-To make a request to the register route:
+To make a request to the refresh route:
 
 * **Request method ==>** `GET`
 
