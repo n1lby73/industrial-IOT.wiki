@@ -96,3 +96,12 @@ You should store the refresh token in local storage or any other storage method 
 _same message would be received if the refresh token is expired_
 
 Instead of forcing the user to re-authorize, use the stored refresh token to generate a new [access token](https://github.com/n1lby73/industrial-IOT/wiki/refreshApi).
+
+User data embedded in the token includes:
+
+* email
+* username
+* role
+* verified
+
+Role and verified indicating the user role (for usage access) and if the user has verified his or her email 
