@@ -5,4 +5,4 @@ To make a request to the verify email route:
 
 * Request method ==> `PUT`
 * Data ==> `{"otp":"sent value"}`
-* Endpoint ==> 
+* Endpoint ==> `https://industrialiot.onrender.com/api/verifyemail`
