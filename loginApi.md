@@ -2,7 +2,7 @@ The purpose of this endpoint is to enable users to access the platform and asser
 
 # Usage
 
-to make a request to the login route:
+To make a request to the login route:
 
 * **Request method ==>** `POST`
 * **Data ==>** `{"email": "usersEmail@email.com", "password": "users Password"}`
