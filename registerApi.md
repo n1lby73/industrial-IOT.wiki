@@ -5,7 +5,7 @@ The purpose of this endpoint is to allow users to sign up through the platform a
 
 to make a request to the register route:
 
-* **Request method ==>** `post`
+* **Request method ==>** `POST`
 
 * **Data ==>** `{
                      "email": "usersEmail@email.com", "username": "users username", "password": "usersPassword"
