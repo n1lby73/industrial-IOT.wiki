@@ -10,7 +10,7 @@ To make a request to the login route:
 
 # Example
 
-**HTML Block:**
+### HTML Block:
 
 ```
 <!DOCTYPE html>
@@ -39,7 +39,7 @@ To make a request to the login route:
 </html>
 ```
 
-**JS Block:**
+### JS Block:
 
 ```
 function submitForm() {
