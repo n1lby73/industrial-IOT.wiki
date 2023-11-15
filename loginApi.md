@@ -4,7 +4,7 @@ The purpose of this endpoint is to enable users to access the platform and asser
 
 to make a request to the login route:
 
-* **Request method ==>** `post`
+* **Request method ==>** `POST`
 * **Data ==>** `{"email": "usersEmail@email.com", "password": "users Password"}`
 * **Endpoint ==>** `https://industrialiot.onrender.com/api/loginapi`
 
