@@ -98,3 +98,32 @@ This endpoint requires a valid refresh token with appropriate JWT configurations
     }
     ```
     - Description: Successful token refresh response containing a new access token.
+
+
+- **Error Responses:**
+
+  - **Status Code:** 401 Unauthorized
+    - **Response Body:**
+      ```json
+      {
+          "error": "Missing Authorization Header"
+      }
+      ```
+    - **Description:** Indicates the absence of the Authorization header.
+
+  - **Status Code:** 401 Unauthorized
+    - **Response Body:**
+      ```json
+      {
+          "message": "invalid token",
+          "error": "<ERROR_DETAILS>"
+      }
+      ```
+    - **Description:** Indicates an invalid refresh token.
+
+### Usage
+
+1. **Request Method:** `POST`
+2. **Endpoint URL:** `https://industrialiot.onrender.com/api/refreshjwt`
+3. **Header:**  Include the Authorization header with the refresh token in the format: 
+   `Bearer <REFRESH_TOKEN>`
