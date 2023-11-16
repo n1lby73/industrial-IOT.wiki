@@ -14,6 +14,10 @@ The Email Verification API allows users to verify their email addresses using a 
 
 ### Request Parameters
 
+
+- **Headers:**
+    - **Content-Type:** application/json
+
 | Parameter | Type   | Description                                    |
 |-----------|--------|------------------------------------------------|
 | `otp`     | String | The one-time password received via email.       |
@@ -52,7 +56,10 @@ The Email Verification API allows users to verify their email addresses using a 
 1. **Request Method:** `PUT`
 2. **Endpoint URL:** `https://industrialiot.onrender.com/api/verifyemail`
 3. **Header:** Include the JWT obtained during login in the Authorization header.
-    `Authorization: Bearer <JWT>`
+    ```
+    Authorization: Bearer <JWT>
+    Content-Type: application/json
+    ```
 4. **Request Body:** JSON object containing the OTP received via email.
     ```
     {
