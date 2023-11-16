@@ -66,21 +66,3 @@ The Email Verification API allows users to verify their email addresses using a 
         "otp": "Your_One_Time_Password"
     }
     ```
-
-### Response (Success)
-* **Status:** 200 OK
-* **Response Body:**
-    ```json
-    {
-        "Success": "Email verified successfully"
-    }
-    ```
-
-### Response (Error)
-* **Status:** 401 Unauthorized
-* **Response Body:**
-    ```json
-    {
-        "error": "Token has expired. Please re-authenticate."
-    }
-    ```
