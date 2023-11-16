@@ -1,107 +1,62 @@
-The purpose of this endpoint is to enable users to access the platform and assert full control over the state of the three-phase electric motor connected to the ESP32 microcontroller through a secure login portal.
+### Overview
+The Login API endpoint enables user authentication by validating provided email and password credentials. Upon successful authentication, the API generates access and refresh tokens, granting access to protected resources.
 
-# Usage
+### Endpoint URL
+* **URL:** `https://industrialiot.onrender.com/api/login`
+* **Method:** `POST`
 
-To make a request to the login route:
+### Request Parameters
 
-* **Request method ==>** `POST`
-* **Data ==>** `{"email": "usersEmail@email.com", "password": "users Password"}`
-* **Endpoint ==>** `https://industrialiot.onrender.com/api/login`
 
-# Example
+| Parameter | Type   | Description                                    |
+|-----------|--------|------------------------------------------------|
+| `email`     | String | User's email (required).       |
+| `password`  | String | 	User's password (required).      |
 
-### HTML Block:
+### Responses
 
-```
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login Page</title>
-    <script src="yourJsFile.js"></script>
-</head>
-<body>
-
-<h1>Login</h1>
-
-<form name="loginForm" onsubmit="return submitForm()">
-    <label for="email">Email:</label>
-    <input type="email" name="email" required><br>
-
-    <label for="password">Password:</label>
-    <input type="password" name="password" required><br>
-
-    <button type="submit">Login</button>
-</form>
-
-</body>
-</html>
-```
-
-### JS Block:
-
-```
-function submitForm() {
-    const email = document.forms["loginForm"]["email"].value;
-    const password = document.forms["loginForm"]["password"].value;
-
-    const formData = {
-        email: email,
-        password: password
-    };
-
-    fetch('https://industrialiot.onrender.com/api/loginapi', {
-        method: 'POST',
-        headers: {
-            'Content-Type': 'application/json'
-        },
-        body: JSON.stringify(formData)
-    })
-    .then()
-    .then()
-    .catch();
-
-    return false;
-}
-```
-
-# Output
-
-on making this request, you'll be presented with two token:
-
-* Access token
-* Refresh token
-
-## sample
-```
-{
-    "msg": "login successful",
-    "token": {
-        "access_token": " access token value",
-        "refresh_token": "refresh token value"
+- **Success Response:**
+  - **Status Code:** 200 OK
+  - **Response Body:**
+    ```json
+    {
+        "msg": "login successful",
+        "token": {
+            "access_token": "<ACCESS_TOKEN>",
+            "refresh_token": "<REFRESH_TOKEN>"
+        }
     }
-}
-```
-Please be aware that to access all other routes, you must use a specific token. It's imperative that you store your refresh token securely and use it to generate a new access token before it expires due to security reasons. Failure to do so will result in an interrupted user experience that nobody wants.
+    ```
+- **Error Responses:**
+  - **Status Code:** 400 Bad Request
+    - **Response Body:**
+      ```json
+      {
+          "msg": "incorrect credentials"
+      }
+      ```
+    - **Description:** Indicates incorrect credentials provided.
 
-You should store the refresh token in local storage or any other storage method that suits your preference to easily retrieve it when the access token is expired. If the access token has timed out, you will receive the following message: 
+  - **Status Code:** 500 Internal Server Error
+    - **Response Body:**
+      ```json
+      {
+          "Error": "Could not login",
+          "Details": "<ERROR_DETAILS>"
+      }
+      ```
+    - **Description:**  Indicates a server error during login.
 
-```
-{
-    "message": "expired token"
-}
-```
+### Usage
 
-_same message would be received if the refresh token is expired_
+1. **Request Method:** `POST`
+2. **Endpoint URL:** `https://industrialiot.onrender.com/api/verifyemail`
+3. **Header:** N/A
+4. **Request Body:** Users login credentials.
+    ```
+    {
+        "email": "user@example.com",
+        "password": "user_password"
+    }
+    ```
 
-Instead of forcing the user to re-authorize, use the stored refresh token to generate a new [access token](https://github.com/n1lby73/industrial-IOT/wiki/refreshApi).
-
-User data embedded in the token includes:
-
-* email
-* username
-* role
-* verified
-
-Role and verified indicating the user role (for usage access) and if the user has verified his or her email 
