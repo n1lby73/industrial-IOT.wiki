@@ -57,4 +57,4 @@ The Users API endpoint retrieves registered user details. It requires authorizat
 
 ### Functionality Details
 
-The usersApi endpoint retrieves user details exclusively for users with the "owner" role. It returns a list of registered users' information, including their ID, username, email, role, and verification status.
+The usersApi endpoint retrieves user details exclusively for users with the `owner` role. It returns a list of registered users' information, including their ID, username, email, role, and verification status.
