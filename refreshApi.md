@@ -84,6 +84,9 @@ The Refresh Token API endpoint allows users to refresh their access token by pro
 This endpoint requires a valid refresh token with appropriate JWT configurations.
 
 ### Request Parameters
+- **Headers:**
+
+    - **Authorization:** `Bearer <REFRESH_TOKEN>`
 
 * **Body Parameters:** None
 
