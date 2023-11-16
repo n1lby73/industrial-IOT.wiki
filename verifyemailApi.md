@@ -61,7 +61,7 @@ The Email Verification API allows users to verify their email addresses using a 
     Content-Type: application/json
     ```
 4. **Request Body:** JSON object containing the OTP received via email.
-    ```
+    ```json
     {
         "otp": "Your_One_Time_Password"
     }
@@ -70,7 +70,7 @@ The Email Verification API allows users to verify their email addresses using a 
 ### Response (Success)
 * **Status:** 200 OK
 * **Response Body:**
-    ```
+    ```json
     {
         "Success": "Email verified successfully"
     }
@@ -79,7 +79,7 @@ The Email Verification API allows users to verify their email addresses using a 
 ### Response (Error)
 * **Status:** 401 Unauthorized
 * **Response Body:**
-    ```
+    ```json
     {
         "error": "Token has expired. Please re-authenticate."
     }
