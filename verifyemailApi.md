@@ -4,7 +4,8 @@ The Email Verification API allows users to verify their email addresses using a 
 
 ### Endpoint URL
 
-`PUT https://industrialiot.onrender.com/api/verifyemail`
+* **URL:** `https://industrialiot.onrender.com/api/verifyemail`
+* **Method:**`PUT`
 
 
 ### Authentication
