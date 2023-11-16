@@ -203,6 +203,6 @@ The Registration API endpoint enables user registration by accepting their email
 
 ### Functionality Details
 
-The registerApi endpoint facilitates user registration with email and username uniqueness constraints. It triggers an email containing an [OTP]() for [verification]() upon successful user creation.
+The registerApi endpoint facilitates user registration with email and username uniqueness constraints. It triggers an email containing an [OTP](https://github.com/n1lby73/industrial-IOT/wiki/genOtpApi) for [verification](https://github.com/n1lby73/industrial-IOT/wiki/verifyemailApi) upon successful user creation.
 
 **_Note: for the register route, it is required of the frontend dev to validate that user is inputing the right password by using the password and confirm password method_**
