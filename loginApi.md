@@ -1,4 +1,5 @@
 ### Overview
+
 The Login API endpoint enables user authentication by validating provided email and password credentials. Upon successful authentication, the API generates access and refresh tokens, granting access to protected resources.
 
 ### Endpoint URL
