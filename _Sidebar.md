@@ -2,7 +2,7 @@
 
 * [queryApi]()
 * [loginApi](https://github.com/n1lby73/industrial-IOT/wiki/loginApi)
-* [usersApi]()
+* [usersApi](https://github.com/n1lby73/industrial-IOT/wiki/usersApi)
 * [deleteApi]()
 * [logOutApi]()
 * [genOtpApi](https://github.com/n1lby73/industrial-IOT/wiki/genOtpApi)
