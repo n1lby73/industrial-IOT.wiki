@@ -7,6 +7,8 @@ The Login API endpoint enables user authentication by validating provided email 
 
 ### Request Parameters
 
+- **Headers:**
+    - **Content-Type:** application/json
 
 | Parameter | Type   | Description                                    |
 |-----------|--------|------------------------------------------------|
@@ -51,7 +53,7 @@ The Login API endpoint enables user authentication by validating provided email 
 
 1. **Request Method:** `POST`
 2. **Endpoint URL:** `https://industrialiot.onrender.com/api/verifyemail`
-3. **Header:** N/A
+3. **Header:** `Content-Type: application/json`
 4. **Request Body:** Users login credentials.
     ```
     {
