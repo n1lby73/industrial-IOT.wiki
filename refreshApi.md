@@ -1,4 +1,4 @@
-The purpose of this endpoint is to allow api consumers be able to retrieve a new access token
+<!--The purpose of this endpoint is to allow api consumers be able to retrieve a new access token
 
 
 # Usage
@@ -69,4 +69,32 @@ function refreshAccessToken() {
     "access_token": "token"
 
 }
-```
+```-->
+
+### Overview
+The Refresh Token API endpoint allows users to refresh their access token by providing a valid refresh token. This action generates a new access token, granting continued access to protected resources.
+
+### Endpoint URL
+
+* **URL:** `https://industrialiot.onrender.com/api/refresh`
+* **Method:**`POST`
+
+### Authentication
+
+This endpoint requires a valid refresh token with appropriate JWT configurations.
+
+### Request Parameters
+
+* **Body Parameters:** None
+
+### Responses
+
+- **Success Response:**
+  - **Status Code:** 200 OK
+  - **Response Body:**
+    ```json
+    {
+        "access_token": "<NEW_ACCESS_TOKEN>"
+    }
+    ```
+    - Description: Successful token refresh response containing a new access token.
