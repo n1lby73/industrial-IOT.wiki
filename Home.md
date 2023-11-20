@@ -55,7 +55,7 @@ The Register API allows new user registration with email verification using OTP.
 ### RefreshJWT
 
 - **Endpoint URL**: [RefreshJWT API](#)
-- **Method**: GET
+- **Method**: POST
 
 The RefreshJWT API refreshes the JWT access token using the refresh token.
 
