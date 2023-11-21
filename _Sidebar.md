@@ -1,10 +1,10 @@
 # **Web App API**
 
-* [queryApi]()
+* [queryApi](https://github.com/n1lby73/industrial-IOT/wiki/queryApi)
 * [loginApi](https://github.com/n1lby73/industrial-IOT/wiki/loginApi)
 * [usersApi](https://github.com/n1lby73/industrial-IOT/wiki/usersApi)
-* [deleteApi]()
-* [logOutApi]()
+* [deleteApi](https://github.com/n1lby73/industrial-IOT/wiki/deleteApi)
+* [logOutApi](https://github.com/n1lby73/industrial-IOT/wiki/loginApi)
 * [genOtpApi](https://github.com/n1lby73/industrial-IOT/wiki/genOtpApi)
 * [pinStatusApi]()
 * [registerApi](https://github.com/n1lby73/industrial-IOT/wiki/registerApi)
