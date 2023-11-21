@@ -25,7 +25,7 @@ The Query API endpoint retrieves the state of the device connected to the specif
   - **Response Body:**
     ```json
     {
-        "motor state": "<DEVICE_STATE>",
+        "state": "<DEVICE_STATE>",
     }
     ```
     - **Description:** Returns the state of the device specified by the provided pin.
