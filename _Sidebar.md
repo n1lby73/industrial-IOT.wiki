@@ -4,7 +4,7 @@
 * [loginApi](https://github.com/n1lby73/industrial-IOT/wiki/loginApi)
 * [usersApi](https://github.com/n1lby73/industrial-IOT/wiki/usersApi)
 * [deleteApi](https://github.com/n1lby73/industrial-IOT/wiki/deleteApi)
-* [logOutApi](https://github.com/n1lby73/industrial-IOT/wiki/loginApi)
+* [logOutApi](https://github.com/n1lby73/industrial-IOT/wiki/logoutApi)
 * [genOtpApi](https://github.com/n1lby73/industrial-IOT/wiki/genOtpApi)
 * [pinStatusApi]()
 * [registerApi](https://github.com/n1lby73/industrial-IOT/wiki/registerApi)
