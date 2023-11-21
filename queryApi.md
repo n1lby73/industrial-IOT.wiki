@@ -35,31 +35,23 @@ The Query API endpoint retrieves the state of the device connected to the specif
     - **Response Body:**
       ```json
       {
-          "state": "<DEVICE_STATE>"
+          "error": "invalid pin"
       }
       ```
-    - **Description:** Indicates incorrect credentials provided.
-
-  - **Status Code:** 500 Internal Server Error
-    - **Response Body:**
-      ```json
-      {
-          "Error": "Could not login",
-          "Details": "<ERROR_DETAILS>"
-      }
-      ```
-    - **Description:**  Indicates a server error during login.
+    - **Description:** Indicates that the device specified by the pin was not found.
 
 ### Usage
 
 1. **Request Method:** `POST`
-2. **Endpoint URL:** `https://industrialiot.onrender.com/api/verifyemail`
+2. **Endpoint URL:** `https://industrialiot.onrender.com/api/query`
 3. **Header:** `Content-Type: application/json`
-4. **Request Body:** Users login credentials.
+4. **Request Body:**
     ```
     {
-        "email": "user@example.com",
-        "password": "user_password"
+        "pin": "<device pin>"
     }
     ```
 
+### Additional Information
+
+For details on consumed pins, functions, and names, [check here]().
