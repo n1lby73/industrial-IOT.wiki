@@ -33,6 +33,7 @@ The Login API endpoint enables user authentication by validating provided email 
         }
     }
     ```
+    - **Description:** Indicates successful login.
 - **Error Responses:**
   - **Status Code:** 400 Bad Request
     - **Response Body:**
