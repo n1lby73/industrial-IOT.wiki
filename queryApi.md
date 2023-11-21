@@ -46,7 +46,7 @@ The Query API endpoint retrieves the state of the device connected to the specif
 2. **Endpoint URL:** `https://industrialiot.onrender.com/api/query`
 3. **Header:** `Content-Type: application/json`
 4. **Request Body:**
-    ```
+    ```json
     {
         "pin": "<device pin>"
     }
