@@ -59,7 +59,7 @@ The Login API endpoint enables user authentication by validating provided email 
 2. **Endpoint URL:** `https://industrialiot.onrender.com/api/verifyemail`
 3. **Header:** `Content-Type: application/json`
 4. **Request Body:** Users login credentials.
-    ```
+    ```json
     {
         "email": "user@example.com",
         "password": "user_password"
