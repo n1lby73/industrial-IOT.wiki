@@ -1,6 +1,6 @@
 ### Overview
 
-The Query API endpoint retrieves the state of the device connected to the specified pin via the micro-controller.
+The Query API enables microcontroller integration, allowing retrieval of switch states based on specified PINs from the database.
 
 ### Endpoint URL
 
@@ -16,7 +16,7 @@ The Query API endpoint retrieves the state of the device connected to the specif
 
 | Parameter | Type   | Description                                    |
 |-----------|--------|------------------------------------------------|
-| `pin`     | String | Device pin (required)       |
+| `pin`     | String | 	PIN for switch querying (required)       |
 
 ### Responses
 
@@ -25,10 +25,10 @@ The Query API endpoint retrieves the state of the device connected to the specif
   - **Response Body:**
     ```json
     {
-        "state": "<DEVICE_STATE>",
+        "success": "<STATE>",
     }
     ```
-    - **Description:** Returns the state of the device specified by the provided pin.
+    - **Description:** Returns the state of the device specified by the provided pin either `0` indicating OFF or `1` indicating ON.
 
 - **Error Responses:**
   - **Status Code:** 404 NOT FOUND
@@ -54,4 +54,4 @@ The Query API endpoint retrieves the state of the device connected to the specif
 
 ### Additional Information
 
-For details on consumed pins, functions, and names, [check here]().
+For details on consumed pins and functions, [check here]().
