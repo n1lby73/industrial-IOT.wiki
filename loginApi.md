@@ -11,6 +11,9 @@ The Login API endpoint enables user authentication by validating provided email 
 - **Headers:**
     - **Content-Type:** application/json
 
+
+* **Body Parameters:**
+
 | Parameter | Type   | Description                                    |
 |-----------|--------|------------------------------------------------|
 | `email`     | String | User's email (required).       |
