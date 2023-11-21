@@ -63,6 +63,10 @@ The Pin Status API endpoint retrieves and displays the current state of a microc
 
     ```json
     {
-        "pin": <PIN_NUMBER>
+        "pin": 26
     }
     ```
+
+### Additional Information
+
+For details on consumed pins and functions, [check here]().
