@@ -67,9 +67,10 @@ The API facilitates direct modification of pin states by providing the necessary
     ```json
     {
         "pin": "<PIN_NUMBER>",
-        "state": "0" or "1"
+        "state": "<DESIRED_STATE}>"
     }
     ```
+    > Note: The `state` field in the request body should only contain either `0` or `1` to represent the desired state.
 
 ### Additional Information
 
