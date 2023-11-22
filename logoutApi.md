@@ -48,3 +48,5 @@ The Logout API endpoint logs the user out of the system by invalidating the JSON
         Content-Type: application/json
     }
     ````
+
+> **NOTE:** Logging out would not work if email is not [verified](https://github.com/n1lby73/industrial-IOT/wiki/Before-request-endpoint#verify-email-request)
