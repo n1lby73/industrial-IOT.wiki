@@ -81,4 +81,4 @@ The resetOutTokenApi endpoint is utilized for resetting a user's password using 
 
 ### Additional Information
 
-For utilizing the OTP sent for verification purpose in other to complete password reset, [click here](https://github.com/n1lby73/industrial-IOT/wiki/resetOutTokenApi). Please ensure to perform a client-side logout before initiating the GET request in cases where the user is not logged in or does not remember their current password.
+This endpoint is affected by `before request` [endpoints]() for user authentication and verification before processing the password reset operation.
