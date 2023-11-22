@@ -74,4 +74,5 @@ The API facilitates direct modification of pin states by providing the necessary
 
 ### Additional Information
 
-For details on consumed pins and functions, [check here]().
+* For details on consumed pins and functions, [check here]().
+* For more error message and causes, [check here](https://github.com/n1lby73/industrial-IOT/wiki/Before-request-endpoint#verify-email-request).
