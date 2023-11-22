@@ -155,4 +155,6 @@ For scenarios where the user is not logged in or does not recall their current p
 
 ### Additional Information
 
-For utilizing the OTP sent for verification purpose in other to complete password reset, [click here](https://github.com/n1lby73/industrial-IOT/wiki/resetOutTokenApi). Please ensure to perform a client-side logout before initiating the GET request in cases where the user is not logged in or does not remember their current password.
+For utilizing the OTP sent for verification purpose in other to complete password reset, [click here](https://github.com/n1lby73/industrial-IOT/wiki/resetOutTokenApi). For more details on this, check [here](https://github.com/n1lby73/industrial-IOT/wiki/Before-request-endpoint#verify-user-login)
+
+> Please ensure to perform a client-side logout before initiating the GET request in cases where the user is not logged in or does not remember their current password.
