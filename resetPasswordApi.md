@@ -9,7 +9,7 @@ For scenarios where the user is not logged in or does not recall their current p
 
 ### Endpoint URL
 
-* **URL:** `https://industrialiot.onrender.com/api/updatepin`
+* **URL:** `https://industrialiot.onrender.com/api/resetpass`
 * **Method:**
 
     1. `PUT`
