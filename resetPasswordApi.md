@@ -31,64 +31,128 @@ For scenarios where the user is not logged in or does not recall their current p
         | `newpass` | String | 	User's new password (required)      |
 
         > Note: Do not forget to do a client side verification for newpass to confirm that user is aware of characters of his password.
+
+
     * **For `GET` method:**
 
         | Parameter | Type   | Description                      |
-        |-----------|--------|---------------------------- -----|
+        |-----------|--------|----------------------------------|
         | `email`   | String | 	User's email address (required) |
 
 ### Responses
 
 * **For `PUT` method:**
 
-- **Success Response:**
-  - **Status Code:** 200 OK
-  - **Response Body:**
-    ```json
-    {
-        "Message": "pin updated successfully"
-    }
-    ```
-    - **Description:** Indicates that the pin state was updated successfully.
+    - **Success Response:**
+      - **Status Code:** 200 OK
+      - **Response Body:**
+        ```json
+        {
+            "Msg": "Password updated successfully"
+        }
+        ```
+        - **Description:** Indicates a successful password update.
 
-- **Error Responses:**
-  - **Status Code:** 400 Bad Request
-    - **Response Body:**
-      ```json
-      {
-          "error": "invalid pin name or number"
-      }
-      ```
-    - **Description:** Indicates an invalid or unrecognized pin number or name provided.
+    - **Error Responses:**
+      - **Status Code:** 400 Bad Request
+        - **Response Body:**
+          ```json
+          {
+              "Error": "Incorrect old password, logout to reset password or try again"
+          }
+          ```
+        - **Description:** Indicates an incorrect current password provided.
 
-  - **Status Code:** 503 Service Unavailable
-    - **Response Body:**
-      ```json
-      {
-          "Alert": "ESP is offline, can't update"
-      }
-      ```
-    - **Description:** Indicates that the ESP is offline, and the pin state cannot be updated.
+      - **Status Code:** 401 Unauthorized
+        - **Response Body:**
+          ```json
+          {
+               "Error": "User not logged in or invalid JWT token"
+          }
+          ```
+        - **Description:** Indicates the user is not logged in or has an invalid JWT token.updated.
+
+      - **Status Code:** 500 Internal Server Error
+        - **Response Body:**
+          ```json
+          {
+               "Error": "Failed to update password",
+               "Details": "<Error Details>"
+          }
+          ```
+        - **Description:** Indicates a failure to update the password due to an internal server error.
+
+* **For `GET` method:**
+
+    - **Success Response:**
+      - **Status Code:** 200 OK
+      - **Response Body:**
+        ```json
+        {
+            "Msg": "Token sent to email"
+        }
+        ```
+        - **Description:** Indicates  successful token generation and email sent for OTP verification.
+
+    - **Error Responses:**
+      - **Status Code:** 400 Bad Request
+        - **Response Body:**
+          ```json
+          {
+              "Error": "Incorrect email or email not registered"
+          }
+          ```
+        - **Description:** Indicates an incorrect email provided or the email not being registered..
+
+      - **Status Code:** 500 Internal Server Error
+        - **Response Body:**
+          ```json
+          {
+               "Error": "Failed to send OTP email",
+               "Details": "<Error Details>"
+          }
+          ```
+        - **Description:** Indicates a failure to send the OTP email due to an internal server error.
 
 ### Usage
 
-1. **Request Method:** `PUT`
-2. **Endpoint URL:** `https://industrialiot.onrender.com/api/updatepin`
-3. **Header:** 
+* **For `PUT` method:**
 
-   ```json
-    Authorization: Bearer <JWT>
-    Content-Type: application/json
-    ```
-4. **Request Body:**
-    ```json
-    {
-        "pin": "<PIN_NUMBER>",
-        "state": "<DESIRED_STATE}>"
-    }
-    ```
-    > Note: The `state` field in the request body should only contain either `0` or `1` to represent the desired state.
+    1. **Request Method:** `PUT`
+    2. **Endpoint URL:** `https://industrialiot.onrender.com/api/resetpass`
+    3. **Header:** 
+
+       ```http
+        Authorization: Bearer <JWT>
+        Content-Type: application/json
+        ```
+
+    4. **Request Body:**
+        ```json
+        {
+            "oldpass": "<CURRENT_PASSWORD>",
+            "newpass": "<NEW_PASSWORD>"
+        }
+        ```
+        > Note: Replace `<CURRENT_PASSWORD>` with the user's current password and `<NEW_PASSWORD>` with the desired new password.
+
+* **For `GET` method:**
+
+    1. **Request Method:** `GET`
+    2. **Endpoint URL:** `https://industrialiot.onrender.com/api/resetpass`
+    3. **Header:** 
+
+       ```http
+        Content-Type: application/json
+        ```
+
+    4. **Request Body:**
+        ```json
+        {
+            "email": "<USER_EMAIL>"
+        }
+        ```
 
 ### Additional Information
 
-For details on consumed pins and functions, [check here]().
+For utilizing the OTP sent for verification purpose in other to complete password reset, [click here](https://github.com/n1lby73/industrial-IOT/wiki/resetOutTokenApi). Please ensure to perform a client-side logout before initiating the GET request in cases where the user is not logged in or does not remember their current password.
