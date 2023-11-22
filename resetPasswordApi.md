@@ -22,15 +22,24 @@ For scenarios where the user is not logged in or does not recall their current p
     - **Content-Type:** application/json
 
 * **Body Parameters:**
-  
-   ### For `PUT`
 
-| Parameter | Type   | Description                                    |
-|-----------|--------|------------------------------------------------|
-| `pin`     | String | 	PIN for switch querying (required)       |
-| `state`   | String | 	New state value (0 or 1) (required)       |
+    * **For `PUT` method:**
+
+        | Parameter | Type   | Description                          |
+        |-----------|--------|--------------------------------------|
+        | `oldpass` | String | 	User's current password (required)  |
+        | `newpass` | String | 	User's new password (required)      |
+
+        > Note: Do not forget to do a client side verification for newpass to confirm that user is aware of characters of his password.
+    * **For `GET` method:**
+
+        | Parameter | Type   | Description                      |
+        |-----------|--------|---------------------------- -----|
+        | `email`   | String | 	User's email address (required) |
 
 ### Responses
+
+* **For `PUT` method:**
 
 - **Success Response:**
   - **Status Code:** 200 OK
