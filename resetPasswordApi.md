@@ -4,7 +4,7 @@ The Reset Password API offers two distinct methods to facilitate password resets
 
 When a user is logged in or presents a valid JWT token and intends to change their password, the API expects a PUT request. This method requires the user to input their current password along with the new password.
 
-For scenarios where the user is not logged in or does not recall their current password, it's recommended to perform a client-side logout before initiating a GET request. This method expects the user's email, triggering the sending of an OTP (One-Time Password) to the user's email address. Verification of this OTP enables the user to set a [new password]().
+For scenarios where the user is not logged in or does not recall their current password, it's recommended to perform a client-side logout before initiating a GET request. This method expects the user's email, triggering the sending of an OTP (One-Time Password) to the user's email address. Verification of this OTP enables the user to set a [new password](https://github.com/n1lby73/industrial-IOT/wiki/resetOutTokenApi).
 
 
 ### Endpoint URL
