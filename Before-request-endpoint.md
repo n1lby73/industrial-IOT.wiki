@@ -27,6 +27,8 @@ The request functions are:
             }
             ``````
             - **Description:** Indicates that the user's email verification is incomplete when accessing a route protected by verifyEmailRequest.
+            
+        > **Note:** To verify user email use [this](https://github.com/n1lby73/industrial-IOT/wiki/verifyemailApi)
 
 * **Affected Routes:**
     - [status checking](https://github.com/n1lby73/industrial-IOT/wiki/pinStatusApi)
