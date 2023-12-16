@@ -26,11 +26,14 @@ The Login API endpoint enables user authentication by validating provided email 
   - **Response Body:**
     ```json
     {
-        "msg": "login successful",
-        "token": {
-            "access_token": "<ACCESS_TOKEN>",
-            "refresh_token": "<REFRESH_TOKEN>"
-        }
+      "msg": "login successful",
+
+      "token": {
+
+          "access_token": "<ACCESS_TOKEN>",
+          "refresh_token": "<REFRESH_TOKEN>"
+
+      }
     }
     ```
     - **Description:** Indicates successful login.
@@ -40,10 +43,19 @@ The Login API endpoint enables user authentication by validating provided email 
     - **Response Body:**
       ```json
       {
-          "msg": "incorrect credentials"
+        "msg": "incorrect credentials"
       }
       ```
     - **Description:** Indicates incorrect credentials provided.
+
+  - **Status Code:** 403 Forbidden
+    - **Response Body:**
+      ```json
+      {
+        "error": "email verification not complete"
+      }
+      ```
+    - **Description:** Indicates uncompleted email verification.
 
   - **Status Code:** 500 Internal Server Error
     - **Response Body:**
