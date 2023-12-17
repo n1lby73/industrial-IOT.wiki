@@ -5,13 +5,14 @@ The Email Verification API allows users to verify their email addresses using a 
 ### Endpoint URL
 
 * **URL:** `https://industrialiot.onrender.com/api/verifyemail`
-* **Method:**
+* **Allowed Methods:**
 
-    1. `POST ==> For completing email verification`
+  | HTTP Method | Function                                                                          |
+  |-------------|-----------------------------------------------------------------------------------|
+  | `POST`      | For completing email verification                                                 |
+  | `PUT`       | For changing email where otp is sent to - for cases of typo during registration   |
+  | `GET`       | Requesting new OTP - cases of expired OTP                                         |
 
-    2. `PUT ==> For changing email where otp is sent to - for cases of typo during registration`
-
-    3. `GET ==> Requesting new OTP - cases of expired OTP`
 
 ### Request Parameters
 - **Headers:**
@@ -93,7 +94,7 @@ The Email Verification API allows users to verify their email addresses using a 
         ```json
         {
           "Error": "Failed to update db", 
-          "Details": <error details>
+          "Details": "<error details>"
         }
         ```
       - **Reason:** Indicates an error to populate database with new data within the server
@@ -104,7 +105,7 @@ The Email Verification API allows users to verify their email addresses using a 
         ```json
         {
           "Error": "verification unsuccessfull",
-          "Details": <error details>
+          "Details": "<error details>"
         }
         ```
       - **Reason:** Indicates an error to complete email verification 
@@ -118,7 +119,7 @@ The Email Verification API allows users to verify their email addresses using a 
         {
           "Success": "email update completed and otp sent to new email",
 
-          "email": <updatedEmail>
+          "email": "<updated Email>"
         }
         ```
         - **Description:** Indicates a successful email change.
