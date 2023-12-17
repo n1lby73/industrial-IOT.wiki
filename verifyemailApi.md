@@ -48,11 +48,11 @@ The Email Verification API allows users to verify their email addresses using a 
       - **Status Code:** 200 OK
       - **Response Body:**
 
-      ```json
-      {
-        "Success": "Email verified successfully"
-      }
-      ```
+        ```json
+        {
+          "Success": "Email verified successfully"
+        }
+        ```
 
     - **Error Responses:**
 
@@ -116,39 +116,50 @@ The Email Verification API allows users to verify their email addresses using a 
       - **Response Body:**
         ```json
         {
-            "Msg": "Password updated successfully"
+          "Success": "email update completed and otp sent to new email",
+
+          "email": <updatedEmail>
         }
         ```
-        - **Description:** Indicates a successful password update.
+        - **Description:** Indicates a successful email change.
 
     - **Error Responses:**
       - **Status Code:** 400 Bad Request
         - **Response Body:**
           ```json
           {
-              "Error": "Incorrect old password, logout to reset password or try again"
+            "error": "email already exist, login instead"
           }
           ```
-        - **Description:** Indicates an incorrect current password provided.
+        - **Description:** Indicates that email user intends to switch to already exsit.
 
-      - **Status Code:** 401 Unauthorized
+      - **Status Code:** 400 Bad Request
         - **Response Body:**
           ```json
           {
-               "Error": "User not logged in or invalid JWT token"
+            "Error": "Invalid email format"
           }
           ```
-        - **Description:** Indicates the user is not logged in or has an invalid JWT token.updated.
+        - **Description:** Indicates the user email is not a valid format
+
+      - **Status Code:** 400 Bad Request
+        - **Response Body:**
+          ```json
+          {
+            "Error":"Invalid old email"
+          }
+          ```
+        - **Description:** Indicates the old email is not a valid one
 
       - **Status Code:** 500 Internal Server Error
         - **Response Body:**
           ```json
           {
-               "Error": "Failed to update password",
-               "Details": "<Error Details>"
+            "Error": "update unsuccessfull",
+            "Details": "<Error Details>"
           }
           ```
-        - **Description:** Indicates a failure to update the password due to an internal server error.
+        - **Description:** Indicates a failure to update the email due to an internal server error.
 
 * **For `GET` method:**
 
@@ -157,57 +168,83 @@ The Email Verification API allows users to verify their email addresses using a 
       - **Response Body:**
         ```json
         {
-            "Msg": "Token sent to email"
+          "success": "otp sent to mail"
         }
         ```
-        - **Description:** Indicates  successful token generation and email sent for OTP verification.
+        - **Description:** Indicates  successful OTP generation and email sent for OTP verification.
 
     - **Error Responses:**
       - **Status Code:** 400 Bad Request
         - **Response Body:**
           ```json
           {
-              "Error": "Incorrect email or email not registered"
+            "Error": "Invalid email format"
           }
           ```
-        - **Description:** Indicates an incorrect email provided or the email not being registered..
+        - **Description:** Indicates the user email is not a valid format
 
       - **Status Code:** 500 Internal Server Error
         - **Response Body:**
           ```json
           {
-               "Error": "Failed to send OTP email",
-               "Details": "<Error Details>"
+            "Error": "could not update db",
+            "Details": "<Error Details>"
           }
           ```
-        - **Description:** Indicates a failure to send the OTP email due to an internal server error.
+        - **Description:** Indicates a failure to update the database with the new OTP
+
+      - **Status Code:** 500 Internal Server Error
+        - **Response Body:**
+          ```json
+          {
+            "error": "OTP generation failed"
+          }
+          ```
+        - **Description:** Indicates a failure to generate the OTP due to an internal server error.
 
 ### Usage
+
+* **For `POST` method:**
+
+    1. **Request Method:** `POST`
+    2. **Endpoint URL:** `https://industrialiot.onrender.com/api/verifyemail`
+
+    3. **Header:** 
+
+       ```http
+        Content-Type: application/json
+       ```
+
+    4. **Request Body:**
+        ```json
+        {
+          "otp": "<OTP sent to mail>",
+          "email": "<Email to be verified>"
+        }
+        ```
 
 * **For `PUT` method:**
 
     1. **Request Method:** `PUT`
-    2. **Endpoint URL:** `https://industrialiot.onrender.com/api/resetpass`
+    2. **Endpoint URL:** `https://industrialiot.onrender.com/api/verifyemail`
     3. **Header:** 
 
        ```http
-        Authorization: Bearer <JWT>
         Content-Type: application/json
-        ```
+       ```
 
     4. **Request Body:**
         ```json
         {
-            "oldpass": "<CURRENT_PASSWORD>",
-            "newpass": "<NEW_PASSWORD>"
+            "email": "<Email used during registration>",
+            "newEmail": "<Email to change to>"
         }
         ```
-        > Note: Replace `<CURRENT_PASSWORD>` with the user's current password and `<NEW_PASSWORD>` with the desired new password.
 
 * **For `GET` method:**
 
     1. **Request Method:** `GET`
-    2. **Endpoint URL:** `https://industrialiot.onrender.com/api/resetpass`
+    2. **Endpoint URL:** `https://industrialiot.onrender.com/api/verifyemail`
     3. **Header:** 
 
        ```http
@@ -217,38 +254,6 @@ The Email Verification API allows users to verify their email addresses using a 
     4. **Request Body:**
         ```json
         {
-            "email": "<USER_EMAIL>"
+          "email": "<USER_EMAIL>"
         }
         ```
-
-### Additional Information
-
-For utilizing the OTP sent for verification purpose in other to complete password reset, [click here](https://github.com/n1lby73/industrial-IOT/wiki/resetOutTokenApi). For more details on this, check [here](https://github.com/n1lby73/industrial-IOT/wiki/Before-request-endpoint#verify-user-login)
-
-> Please ensure to perform a client-side logout before initiating the GET request in cases where the user is not logged in or does not remember their current password.
-
-### Authentication
-
-- This endpoint requires a valid JSON Web Token (JWT) obtained by [logging](https://github.com/n1lby73/industrial-IOT/wiki/loginApi) in to the system.
-
-
-
-
-### Usage
-
-1. **Request Method:** `PUT`
-2. **Endpoint URL:** `https://industrialiot.onrender.com/api/verifyemail`
-3. **Header:** Include the JWT obtained during login in the Authorization header.
-
-    ```
-    Authorization: Bearer <JWT>
-    Content-Type: application/json
-    ```
-
-4. **Request Body:** JSON object containing the OTP received via email.
-
-    ```json
-    {
-        "otp": "Your_One_Time_Password"
-    }
-    ```
