@@ -143,6 +143,7 @@ The Registration API endpoint enables user registration by accepting their email
 | `username`  | String | 	User's desired username (required).      |
 | `password`  | String | 	User's password (required).      |
 
+>**_Note: for the register route, it is required of the frontend dev to validate that user is inputing the right password by using the password and confirm password method_**
 
 ### Responses
 
@@ -152,6 +153,7 @@ The Registration API endpoint enables user registration by accepting their email
     ```json
     {
         "Success": "new user created and otp sent to mail"
+        "email": "<users registered email>"
     }
     ```
     - **Description:** Indicates successful user registration and OTP sent to the provided email.
@@ -174,6 +176,15 @@ The Registration API endpoint enables user registration by accepting their email
       }
       ```
     - **Description:** Indicates that the provided email is already registered.
+
+  - **Status Code:** 400 Bad Request
+    - **Response Body:**
+      ```json
+      {
+          "Error": "Invalid email format"
+      }
+      ```
+    - **Description:** Indicates that the provided email is not in a correct format.
 
   - **Status Code:** 500 Internal Server Error
     - **Response Body:**
@@ -203,6 +214,4 @@ The Registration API endpoint enables user registration by accepting their email
 
 ### Functionality Details
 
-The registerApi endpoint facilitates user registration with email and username uniqueness constraints. It triggers an email containing an [OTP](https://github.com/n1lby73/industrial-IOT/wiki/genOtpApi) for [verification](https://github.com/n1lby73/industrial-IOT/wiki/verifyemailApi) upon successful user creation.
-
-**_Note: for the register route, it is required of the frontend dev to validate that user is inputing the right password by using the password and confirm password method_**
+The registerApi endpoint facilitates user registration with email and username uniqueness constraints. It triggers an email containing an OTP for [verification](https://github.com/n1lby73/industrial-IOT/wiki/verifyemailApi) upon successful user creation.
