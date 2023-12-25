@@ -26,7 +26,7 @@ The Delete API endpoint removes a user from the database based on their email. I
   - **Response Body:**
     ```json
     {
-        "msg": "<USER_EMAIL> has been deleted from the database"
+      "success": "<USER_EMAIL> has been deleted from the database"
     }
     ```
     - **Description:** Indicates successful deletion of the user from the database.

@@ -27,7 +27,7 @@ The Update User Role API endpoint allows authorized users with owner privileges 
   - **Response Body:**
     ```json
     {
-        "Msg": "User's role has been updated successfully"
+      "success": "User's role has been updated successfully"
     }
     ```
     - **Description:** Indicates that the user's role has been updated successfully.

@@ -26,7 +26,7 @@ The Synchronize Emergency State API endpoint is exclusively intended for the mic
   - **Response Body:**
     ```json
     {
-        "msg": "Broadcast successful"
+        "success": "Broadcast successful"
     }
     ```
     - **Description:** Indicates successful broadcasting of the emergency state to update the web interface.

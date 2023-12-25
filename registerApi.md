@@ -152,7 +152,7 @@ The Registration API endpoint enables user registration by accepting their email
   - **Response Body:**
     ```json
     {
-        "Success": "new user created and otp sent to mail"
+        "success": "new user created and otp sent to mail"
         "email": "<users registered email>"
     }
     ```

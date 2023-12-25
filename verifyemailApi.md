@@ -51,7 +51,7 @@ The Email Verification API allows users to verify their email addresses using a 
 
         ```json
         {
-          "Success": "Email verified successfully"
+          "success": "Email verified successfully"
         }
         ```
 
@@ -117,7 +117,7 @@ The Email Verification API allows users to verify their email addresses using a 
       - **Response Body:**
         ```json
         {
-          "Success": "email update completed and otp sent to new email",
+          "success": "email update completed and otp sent to new email",
 
           "email": "<updated Email>"
         }

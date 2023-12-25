@@ -30,7 +30,7 @@ The resetOutTokenApi endpoint is utilized for resetting a user's password using 
 
     ```json
     {
-        "Msg": "Password updated successfully"
+        "succcess": "Password updated successfully"
     }
     ```
 

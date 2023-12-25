@@ -48,7 +48,7 @@ For scenarios where the user is not logged in or does not recall their current p
       - **Response Body:**
         ```json
         {
-            "Msg": "Password updated successfully"
+            "success": "Password updated successfully"
         }
         ```
         - **Description:** Indicates a successful password update.
@@ -89,7 +89,7 @@ For scenarios where the user is not logged in or does not recall their current p
       - **Response Body:**
         ```json
         {
-            "Msg": "Token sent to email"
+            "success": "Token sent to email"
         }
         ```
         - **Description:** Indicates  successful token generation and email sent for OTP verification.

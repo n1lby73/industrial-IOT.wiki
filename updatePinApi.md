@@ -29,7 +29,7 @@ The API facilitates direct modification of pin states by providing the necessary
   - **Response Body:**
     ```json
     {
-        "Message": "pin updated successfully"
+        "success": "pin updated successfully"
     }
     ```
     - **Description:** Indicates that the pin state was updated successfully.

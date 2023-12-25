@@ -22,7 +22,7 @@ The Logout API endpoint logs the user out of the system by invalidating the JSON
   - **Response Body:**
     ```json
     {
-        "msg": "logout successful",
+      "success": "logout successful",
     }
     ```
     - **Description:** Indicates successful logout from the system.

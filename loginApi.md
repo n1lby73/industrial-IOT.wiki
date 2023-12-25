@@ -26,7 +26,7 @@ The Login API endpoint enables user authentication by validating provided email 
   - **Response Body:**
     ```json
     {
-      "msg": "login successful",
+      "success": "login successful",
 
       "token": {
 
