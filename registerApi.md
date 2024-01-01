@@ -163,7 +163,7 @@ The Registration API endpoint enables user registration by accepting their email
     - **Response Body:**
       ```json
       {
-          "Error": "Username is already taken"
+          "error": "username is already taken"
       }
       ```
     - **Description:** Indicates that the provided username already exists.
@@ -172,7 +172,7 @@ The Registration API endpoint enables user registration by accepting their email
     - **Response Body:**
       ```json
       {
-          "Error": "Email already exists"
+          "error": "email already exist"
       }
       ```
     - **Description:** Indicates that the provided email is already registered.
@@ -181,7 +181,7 @@ The Registration API endpoint enables user registration by accepting their email
     - **Response Body:**
       ```json
       {
-          "Error": "Invalid email format"
+          "error": "invalid email format"
       }
       ```
     - **Description:** Indicates that the provided email is not in a correct format.
@@ -190,8 +190,8 @@ The Registration API endpoint enables user registration by accepting their email
     - **Response Body:**
       ```json
       {
-          "Error": "Failed to create user",
-          "Details": "<ERROR_DETAILS>"
+          "error": "failed to create user",
+          "details": "<ERROR_DETAILS>"
       }
       ```
     - **Description:**  Indicates a server error occurred during user creation.
