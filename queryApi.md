@@ -1,6 +1,7 @@
 ### Overview
 
-The Query API enables microcontroller integration, allowing retrieval of switch states based on specified PINs from the database.
+<!-- The Query API enables microcontroller integration, allowing retrieval of switch states based on specified PINs from the database. -->
+The Query API is exclusively designed for microcontroller integration, facilitating the retrieval of switch states based on specified PINs from the database.
 
 ### Endpoint URL
 
@@ -25,7 +26,7 @@ The Query API enables microcontroller integration, allowing retrieval of switch 
   - **Response Body:**
     ```json
     {
-        "success": "<STATE>",
+      "success": "<STATE>",
     }
     ```
     - **Description:** Returns the state of the device specified by the provided pin either `0` indicating OFF or `1` indicating ON.
@@ -35,7 +36,7 @@ The Query API enables microcontroller integration, allowing retrieval of switch 
     - **Response Body:**
       ```json
       {
-          "error": "invalid pin"
+        "error": "invalid pin"
       }
       ```
     - **Description:** Indicates that the device specified by the pin was not found.
@@ -48,10 +49,10 @@ The Query API enables microcontroller integration, allowing retrieval of switch 
 4. **Request Body:**
     ```json
     {
-        "pin": "<device pin>"
+      "pin": "<device pin>"
     }
     ```
 
 ### Additional Information
 
-For details on consumed pins and functions, [check here]().
+For details on consumed pins and functions, [check here](https://github.com/n1lby73/industrial-IOT/wiki/micro-controller).
