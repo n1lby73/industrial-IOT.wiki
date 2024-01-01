@@ -1,6 +1,6 @@
 ### Overview
 
-The Pin Status API endpoint retrieves and displays the current state of a microcontroller pin. It requires authentication through a JSON Web Token (JWT) and provides information about the status of the specified pin.
+The Pin Status API endpoint retrieves and returns the current state of a microcontroller pin form the database. It requires authentication through a JSON Web Token (JWT) and provides information about the status of the specified pin.
 
 ### Endpoint URL
 
@@ -24,7 +24,7 @@ The Pin Status API endpoint retrieves and displays the current state of a microc
   - **Response Body:**
     ```json
     {
-        "motor state": "<PIN_STATE>"
+      "motor state": "<PIN_STATE>"
     }
     ```
     - **Description:** Indicates the state of the specified pin retrieved successfully.
@@ -34,16 +34,16 @@ The Pin Status API endpoint retrieves and displays the current state of a microc
     - **Response Body:**
       ```json
       {
-          "error": "invalid pin"
+        "error": "invalid pin"
       }
       ```
     - **Description:** Indicates an invalid or unrecognized pin number provided.
 
-  - **Status Code:** 200 OK
+  - **Status Code:** 503 service unavailable
   - **Response Body:**
     ```json
     {
-        "Alert": "ESP is offline. Current state unknown"
+      "Alert": "ESP is offline. Current state unknown"
     }
     ```
     - **Description:** Indicates that the ESP is offline, and the current state of the device is unknown.
@@ -63,11 +63,11 @@ The Pin Status API endpoint retrieves and displays the current state of a microc
 
     ```json
     {
-        "pin": 26
+      "pin": 26
     }
     ```
 
 ### Additional Information
 
-* For details on consumed pins and functions, [check here]().
+* For details on consumed pins and functions, [check here](https://github.com/n1lby73/industrial-IOT/wiki/micro-controller).
 * For more error message and causes, [check here](https://github.com/n1lby73/industrial-IOT/wiki/Before-request-endpoint#verify-email-request).
