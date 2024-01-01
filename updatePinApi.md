@@ -1,8 +1,12 @@
 ### Overview
 
-The Update Pin State API endpoint enables authorized users to modify the state of a microcontroller pin. This endpoint requires authentication through a JSON Web Token (JWT) and allows for updating the state of a specified pin. It is designed for both direct state alteration and enabling buttons on a webpage to modify the state displayed on the user interface dynamically.
+<!-- The Update Pin State API endpoint enables authorized users to modify the state of a microcontroller pin. This endpoint requires authentication through a JSON Web Token (JWT) and allows for updating the state of a specified pin. It is designed for both direct state alteration and enabling buttons on a webpage to modify the state displayed on the user interface dynamically.
 
 The API facilitates direct modification of pin states by providing the necessary pin number or name along with the desired state (0 or 1). Moreover, it can be integrated into webpage functionalities, empowering buttons to interact with the server, resulting in real-time updates of the displayed pin state.
+
+Additionally, upon successful pin state updates, the server emits a socket message (webUpdate) to connected clients, providing the updated state information. This enables real-time updates in the user interface, ensuring users are promptly notified of state changes. -->
+
+The Update Pin State API authorizes users to securely modify microcontroller pin states. It requires JWT authentication, facilitating specific pin updates and enabling real-time changes to the displayed state. Developers utilizing this API should consider integrating WebSocket functionality for seamless web experiences and immediate UI updates, including handling offline notifications. This supports direct state alterations and ensures prompt notifications to all connected clients upon successful updates, enhancing the overall user experience.
 
 ### Endpoint URL
 
@@ -53,6 +57,29 @@ The API facilitates direct modification of pin states by providing the necessary
       ```
     - **Description:** Indicates that the ESP is offline, and the pin state cannot be updated.
 
+### Real-time Updates
+When the pin state is successfully updated, the server emits a socket message to connected clients with the following information:
+
+  - **Socket Message:** webUpdate
+  - **Payload:**
+
+    ```json
+    {
+      "stateUpdated": "<NEW_STATE>"
+    }
+    ```
+
+Notifies connected clients when the ESP is offline, providing information about the unknown current state.
+
+  - **Socket Message:** offline
+  - **Payload:**
+
+    ```json
+    {
+      "Alert": "Esp is offline. Current state unknown"
+    }
+    ```
+    
 ### Usage
 
 1. **Request Method:** `PUT`
@@ -74,5 +101,6 @@ The API facilitates direct modification of pin states by providing the necessary
 
 ### Additional Information
 
-* For details on consumed pins and functions, [check here]().
+* For details on consumed pins and functions, [check here](https://github.com/n1lby73/industrial-IOT/wiki/micro-controller).
 * For more error message and causes, [check here](https://github.com/n1lby73/industrial-IOT/wiki/Before-request-endpoint#verify-email-request).
+* For other real time communication socket handler, [check here](https://github.com/n1lby73/industrial-IOT/wiki/socketIO)
