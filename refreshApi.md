@@ -109,7 +109,7 @@ This endpoint requires a valid refresh token with appropriate JWT configurations
     - **Response Body:**
       ```json
       {
-          "error": "Missing Authorization Header"
+        "error": "Missing Authorization Header"
       }
       ```
     - **Description:** Indicates the absence of the Authorization header.
@@ -118,8 +118,8 @@ This endpoint requires a valid refresh token with appropriate JWT configurations
     - **Response Body:**
       ```json
       {
-          "message": "invalid token",
-          "error": "<ERROR_DETAILS>"
+        "message": "invalid token",
+        "error": "<ERROR_DETAILS>"
       }
       ```
     - **Description:** Indicates an invalid refresh token.
