@@ -33,7 +33,7 @@ The Update Pin State API authorizes users to securely modify microcontroller pin
   - **Response Body:**
     ```json
     {
-        "success": "pin updated successfully"
+      "success": "pin updated successfully"
     }
     ```
     - **Description:** Indicates that the pin state was updated successfully.
@@ -43,7 +43,7 @@ The Update Pin State API authorizes users to securely modify microcontroller pin
     - **Response Body:**
       ```json
       {
-          "error": "invalid pin name or number"
+        "error": "invalid pin name or number"
       }
       ```
     - **Description:** Indicates an invalid or unrecognized pin number or name provided.
@@ -52,7 +52,7 @@ The Update Pin State API authorizes users to securely modify microcontroller pin
     - **Response Body:**
       ```json
       {
-          "Alert": "ESP is offline, can't update"
+        "Alert": "ESP is offline, can't update"
       }
       ```
     - **Description:** Indicates that the ESP is offline, and the pin state cannot be updated.
