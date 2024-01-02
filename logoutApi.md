@@ -31,8 +31,8 @@ The Logout API endpoint logs the user out of the system by invalidating the JSON
     - **Response Body:**
       ```json
       {
-          "Error": "logout unsuccessful",
-          "Details": "<ERROR_DETAILS>"
+        "error": "logout unsuccessful",
+        "details": "<ERROR_DETAILS>"
       }
       ```
     - **Description:**  Indicates a server error during logout process.
@@ -42,11 +42,11 @@ The Logout API endpoint logs the user out of the system by invalidating the JSON
 1. **Request Method:** `POST`
 2. **Endpoint URL:** `https://industrialiot.onrender.com/api/logout`
 3. **Header:** 
-    ```json
+    ```html
     {
-        Authorization: Bearer <JWT>
-        Content-Type: application/json
+      Authorization: Bearer <JWT>
+      Content-Type: application/json
     }
     ````
 
-> **NOTE:** Logging out would not work if email is not [verified](https://github.com/n1lby73/industrial-IOT/wiki/Before-request-endpoint#verify-email-request)
+> **NOTE:** Logging out would not work if email is not [verified](https://github.com/n1lby73/industrial-IOT/wiki/constraints#verify-email-request)
