@@ -30,7 +30,7 @@ The resetOutTokenApi endpoint is utilized for resetting a user's password using 
 
     ```json
     {
-        "succcess": "Password updated successfully"
+        "succcess": "password updated successfully"
     }
     ```
 
@@ -43,7 +43,7 @@ The resetOutTokenApi endpoint is utilized for resetting a user's password using 
 
     ```json
     {
-       "Error": "Invalid Token"
+       "error": "invalid token"
     }
     ```
 
@@ -54,11 +54,47 @@ The resetOutTokenApi endpoint is utilized for resetting a user's password using 
 
     ```json
     {
-       "Error": "Expired token"
+       "error": "expired token"
     }
     ```
 
     - **Description:** Indicates that the token has expired.
+
+  - **Status Code:** 401 unauthorized
+    - **Response Body:**
+
+    ```json
+    {
+       "error": "user is logged in"
+    }
+    ```
+
+    - **Description:** Indicates that the user is logged in.
+
+  - **Status Code:** 500 Internal server error
+    - **Response Body:**
+
+    ```json
+    {
+       "error": "failed to trash expired token"
+       "details": "<ERROR_DETAILS>"
+    }
+    ```
+
+    - **Description:** Indicates inability to trash the old token.
+
+   - **Status Code:** 500 Internal server error
+    - **Response Body:**
+
+    ```json
+    {
+       "error": "password update unsuccessfull"
+       "details": "<ERROR_DETAILS>"
+    }
+    ```
+
+    - **Description:** Indicates inability to update the password.
+
 
 ### Usage
 
@@ -81,4 +117,4 @@ The resetOutTokenApi endpoint is utilized for resetting a user's password using 
 
 ### Additional Information
 
-This endpoint is affected by `before request` [endpoints]() for user authentication and verification before processing the password reset operation.
+This endpoint is affected by `before request` [endpoints](https://github.com/n1lby73/industrial-IOT/wiki/constraints#before-request) for user authentication and verification before processing the password reset operation.
