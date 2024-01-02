@@ -30,7 +30,7 @@ The resetOutTokenApi endpoint is utilized for resetting a user's password using 
 
     ```json
     {
-        "succcess": "password updated successfully"
+      "succcess": "password updated successfully"
     }
     ```
 
@@ -43,7 +43,7 @@ The resetOutTokenApi endpoint is utilized for resetting a user's password using 
 
     ```json
     {
-       "error": "invalid token"
+     "error": "invalid token"
     }
     ```
 
@@ -54,7 +54,7 @@ The resetOutTokenApi endpoint is utilized for resetting a user's password using 
 
     ```json
     {
-       "error": "expired token"
+      "error": "expired token"
     }
     ```
 
@@ -65,7 +65,7 @@ The resetOutTokenApi endpoint is utilized for resetting a user's password using 
 
     ```json
     {
-       "error": "user is logged in"
+     "error": "user is logged in"
     }
     ```
 
@@ -76,8 +76,8 @@ The resetOutTokenApi endpoint is utilized for resetting a user's password using 
 
     ```json
     {
-       "error": "failed to trash expired token"
-       "details": "<ERROR_DETAILS>"
+     "error": "failed to trash expired token"
+     "details": "<ERROR_DETAILS>"
     }
     ```
 
@@ -88,8 +88,8 @@ The resetOutTokenApi endpoint is utilized for resetting a user's password using 
 
     ```json
     {
-       "error": "password update unsuccessfull"
-       "details": "<ERROR_DETAILS>"
+     "error": "password update unsuccessfull"
+      "details": "<ERROR_DETAILS>"
     }
     ```
 
@@ -109,8 +109,8 @@ The resetOutTokenApi endpoint is utilized for resetting a user's password using 
 4. **Request Body:**
     ```json
     {
-        "token": "<RESET_TOKEN>",
-        "new": "<NEW_PASSWORD>"
+      "token": "<RESET_TOKEN>",
+      "new": "<NEW_PASSWORD>"
     }
     ```
 
