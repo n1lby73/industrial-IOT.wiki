@@ -72,3 +72,5 @@ The request functions are:
   }
   ```
     - **Description:** Indicates that the user is logged out when accessing a route that requires a GET method.
+
+### Before request:
