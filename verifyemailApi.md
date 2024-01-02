@@ -51,7 +51,7 @@ The Email Verification API allows users to verify their email addresses using a 
 
         ```json
         {
-          "success": "Email verified successfully"
+          "success": "email verified successfully"
         }
         ```
 
@@ -62,7 +62,7 @@ The Email Verification API allows users to verify their email addresses using a 
 
         ```json
         {
-          "Msg":"email verification already completed"
+          "alert":"email verification already completed"
         }
         ```
 
@@ -73,7 +73,7 @@ The Email Verification API allows users to verify their email addresses using a 
 
         ```json
         {
-          "Error": "Invalid otp entered"
+          "error": "invalid otp entered"
         }
         ```
       - **Reason:** User input a wrong OTP that was not stored in the database
@@ -83,7 +83,7 @@ The Email Verification API allows users to verify their email addresses using a 
 
         ```json
         {
-          "error": "Expired otp, request for a new one"
+          "error": "expired otp, request for a new one"
         }
         ```
       - **Reason:** OTP timeout has elapsed
@@ -93,8 +93,8 @@ The Email Verification API allows users to verify their email addresses using a 
 
         ```json
         {
-          "Error": "Failed to update db", 
-          "Details": "<error details>"
+          "error": "failed to update db", 
+          "details": "<error details>"
         }
         ```
       - **Reason:** Indicates an error to populate database with new data within the server
@@ -104,8 +104,8 @@ The Email Verification API allows users to verify their email addresses using a 
 
         ```json
         {
-          "Error": "verification unsuccessfull",
-          "Details": "<error details>"
+          "error": "verification unsuccessfull",
+          "details": "<error details>"
         }
         ```
       - **Reason:** Indicates an error to complete email verification 
@@ -125,20 +125,20 @@ The Email Verification API allows users to verify their email addresses using a 
         - **Description:** Indicates a successful email change.
 
     - **Error Responses:**
-      - **Status Code:** 400 Bad Request
+      - **Status Code:** 409 conflict
         - **Response Body:**
           ```json
           {
-            "error": "email already exist, login instead"
+            "alert": "email already exist, login instead"
           }
           ```
-        - **Description:** Indicates that email user intends to switch to already exsit.
+        - **Description:** Indicates that email user intends to switch to already exist.
 
       - **Status Code:** 400 Bad Request
         - **Response Body:**
           ```json
           {
-            "Error": "Invalid email format"
+            "error": "invalid email format"
           }
           ```
         - **Description:** Indicates the user email is not a valid format
@@ -147,7 +147,7 @@ The Email Verification API allows users to verify their email addresses using a 
         - **Response Body:**
           ```json
           {
-            "Error":"Invalid old email"
+            "error":"invalid old email"
           }
           ```
         - **Description:** Indicates the old email is not a valid one
@@ -156,8 +156,8 @@ The Email Verification API allows users to verify their email addresses using a 
         - **Response Body:**
           ```json
           {
-            "Error": "update unsuccessfull",
-            "Details": "<Error Details>"
+            "error": "update unsuccessfull",
+            "details": "<Error Details>"
           }
           ```
         - **Description:** Indicates a failure to update the email due to an internal server error.
@@ -175,11 +175,20 @@ The Email Verification API allows users to verify their email addresses using a 
         - **Description:** Indicates  successful OTP generation and email sent for OTP verification.
 
     - **Error Responses:**
+      - **Status Code:** 409 conflict
+        - **Response Body:**
+          ```json
+          {
+            "alert": "email already exist, login instead"
+          }
+          ```
+        - **Description:** Indicates that email user is requestng OTP for has already been verified.
+
       - **Status Code:** 400 Bad Request
         - **Response Body:**
           ```json
           {
-            "Error": "Invalid email format"
+            "error": "invalid email format"
           }
           ```
         - **Description:** Indicates the user email is not a valid format
@@ -188,8 +197,8 @@ The Email Verification API allows users to verify their email addresses using a 
         - **Response Body:**
           ```json
           {
-            "Error": "could not update db",
-            "Details": "<Error Details>"
+            "error": "could not update db",
+            "details": "<Error Details>"
           }
           ```
         - **Description:** Indicates a failure to update the database with the new OTP
