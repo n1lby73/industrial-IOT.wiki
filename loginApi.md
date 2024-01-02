@@ -30,8 +30,8 @@ The Login API endpoint enables user authentication by validating provided email 
 
       "token": {
 
-          "access_token": "<ACCESS_TOKEN>",
-          "refresh_token": "<REFRESH_TOKEN>"
+        "access_token": "<ACCESS_TOKEN>",
+        "refresh_token": "<REFRESH_TOKEN>"
 
       }
     }
@@ -43,7 +43,7 @@ The Login API endpoint enables user authentication by validating provided email 
     - **Response Body:**
       ```json
       {
-        "msg": "incorrect credentials"
+        "error": "incorrect credentials"
       }
       ```
     - **Description:** Indicates incorrect credentials provided.
@@ -61,8 +61,8 @@ The Login API endpoint enables user authentication by validating provided email 
     - **Response Body:**
       ```json
       {
-          "Error": "Could not login",
-          "Details": "<ERROR_DETAILS>"
+        "error": "could not login",
+        "details": "<ERROR_DETAILS>"
       }
       ```
     - **Description:**  Indicates a server error during login.
@@ -75,8 +75,8 @@ The Login API endpoint enables user authentication by validating provided email 
 4. **Request Body:** Users login credentials.
     ```json
     {
-        "email": "user@example.com",
-        "password": "user_password"
+      "email": "user@example.com",
+      "password": "user_password"
     }
     ```
 
