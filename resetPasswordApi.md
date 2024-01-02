@@ -4,7 +4,7 @@ The Reset Password API offers two distinct methods to facilitate password resets
 
 When a user is logged in or presents a valid JWT token and intends to change their password, the API expects a PUT request. This method requires the user to input their current password along with the new password.
 
-For scenarios where the user is not logged in or does not recall their current password, it's recommended to perform a client-side logout before initiating a GET request. This method expects the user's email, triggering the sending of an OTP (One-Time Password) to the user's email address. Verification of this OTP enables the user to set a [new password](https://github.com/n1lby73/industrial-IOT/wiki/resetOutTokenApi).
+For scenarios where the user is not logged in or does not recall their current password, it's recommended to perform a client-side logout before initiating a GET request. This method expects the user's email, triggering the sending of a token that comprises of their username and OTP (One-Time Password) to the user's email address. Verification of this token enables the user to set a [new password](https://github.com/n1lby73/industrial-IOT/wiki/resetOutTokenApi).
 
 
 ### Endpoint URL
@@ -48,7 +48,7 @@ For scenarios where the user is not logged in or does not recall their current p
       - **Response Body:**
         ```json
         {
-            "success": "Password updated successfully"
+          "success": "password updated successfully"
         }
         ```
         - **Description:** Indicates a successful password update.
@@ -58,26 +58,26 @@ For scenarios where the user is not logged in or does not recall their current p
         - **Response Body:**
           ```json
           {
-              "Error": "Incorrect old password, logout to reset password or try again"
+              "error": "Incorrect old password, logout to reset password or try again"
           }
           ```
         - **Description:** Indicates an incorrect current password provided.
 
-      - **Status Code:** 401 Unauthorized
+      <!-- - **Status Code:** 401 Unauthorized
         - **Response Body:**
           ```json
           {
-               "Error": "User not logged in or invalid JWT token"
+            "error": "user not logged in or invalid JWT token"
           }
           ```
-        - **Description:** Indicates the user is not logged in or has an invalid JWT token.updated.
+        - **Description:** Indicates the user is not logged in or has an invalid JWT token.updated. -->
 
       - **Status Code:** 500 Internal Server Error
         - **Response Body:**
           ```json
           {
-               "Error": "Failed to update password",
-               "Details": "<Error Details>"
+            "error": "failed to update password",
+            "details": "<Error Details>"
           }
           ```
         - **Description:** Indicates a failure to update the password due to an internal server error.
@@ -89,7 +89,7 @@ For scenarios where the user is not logged in or does not recall their current p
       - **Response Body:**
         ```json
         {
-            "success": "Token sent to email"
+          "success": "token sent to email"
         }
         ```
         - **Description:** Indicates  successful token generation and email sent for OTP verification.
@@ -99,7 +99,7 @@ For scenarios where the user is not logged in or does not recall their current p
         - **Response Body:**
           ```json
           {
-              "Error": "Incorrect email or email not registered"
+            "error": "incorrect email"
           }
           ```
         - **Description:** Indicates an incorrect email provided or the email not being registered..
@@ -108,8 +108,8 @@ For scenarios where the user is not logged in or does not recall their current p
         - **Response Body:**
           ```json
           {
-               "Error": "Failed to send OTP email",
-               "Details": "<Error Details>"
+            "error": "failed to store token",
+            "details": "<Error Details>"
           }
           ```
         - **Description:** Indicates a failure to send the OTP email due to an internal server error.
