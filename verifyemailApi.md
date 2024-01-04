@@ -57,6 +57,17 @@ The Email Verification API allows users to verify their email addresses using a 
 
     - **Error Responses:**
 
+    - **Status Code:** 400 Bad Request
+      - **Response Body:**
+
+        ```json
+        {
+          "error": "email does not exist"
+        }
+        ```
+
+      - **Reason:** The email sent to verify has not been registered or does not exist in the database
+
     - **Status Code:** 409 Conflict
       - **Response Body:**
 
