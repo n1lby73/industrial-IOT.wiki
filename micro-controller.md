@@ -1,6 +1,6 @@
 # Overview
 
-The micro controller currently makes use of HTTP protocol to commiunicate with the flask server
+The micro controller currently makes use of HTTP protocol to commiunicate with the flask server. currently the three phase induction motor state can be manipulated physically and via the web server only
 
 # Hardware requirements
 
@@ -19,16 +19,25 @@ The micro controller currently makes use of HTTP protocol to commiunicate with t
 
 
 ### GPIO Definition
-| Esp32 digital pin | Custom name | usage |
+
+| Esp32 digital pin | Custom name | Usage |
 | :----:  | :----: | :----: |
 | pin 26  |  stato | Three phase induction motor connected via solid state relay |
-| pin 22 | emergency | Sends the microcontroller to emergency mode |
-| pin 23 | R-emergency | Breaks the esp32 out of the emergency state |
+| pin 22 | emergency | Sends the micro-controller to emergency mode |
+| pin 23 | R-emergency | Breaks the micro-controller out of the emergency state |
 | pin 14 | alarm | To alert nearby technician of the emergency state |
-| pin 27 | motorpb | Start and stop the motor physically |
+| pin 27 | motorpb | Start and stop the motor physically via push button |
+
+# Server endpoint
+
+| Endpoints | Method | Function Name | Usage |
+| :----: | :----: | :----: | :----: |
+| `*/api/synchardchanges` | `PUT` | syncHardChanges() | Synchronizes local on and off event triggered by the __motorpb *gpio* pin__ to the flask server |
+| `*/api/emergency` | `PUT` | syncEmergency() | Reports the current emergency state to the flask server |
+| `*/api/query` | `POST` | void loop() | Constantly retrives the state of the electic motor [**stato**] from the server |
 
 
-## Usage 
+<!-- ## Usage 
 
 - Download the project [zip](https://github.com/n1lby73/smart-watering-system/archive/refs/heads/main.zip)
 
@@ -39,4 +48,4 @@ The micro controller currently makes use of HTTP protocol to commiunicate with t
 - Upload and wire your circuit using the schematics below
 
 
-![circuit diagram](https://user-images.githubusercontent.com/65239245/185811462-699d7f81-4db8-4ba8-acc4-001bdbfc1be7.png)
+![circuit diagram](https://user-images.githubusercontent.com/65239245/185811462-699d7f81-4db8-4ba8-acc4-001bdbfc1be7.png) -->
