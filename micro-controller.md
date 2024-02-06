@@ -28,7 +28,8 @@ The micro controller currently makes use of HTTP protocol to commiunicate with t
 | pin 14 | alarm | To alert nearby technician of the emergency state |
 | pin 27 | motorpb | Start and stop the motor physically via push button |
 
-# Server endpoint
+# Software 
+## Server endpoint
 
 | Endpoints | Method | Function Name | Usage |
 | :----: | :----: | :----: | :----: |
@@ -36,6 +37,7 @@ The micro controller currently makes use of HTTP protocol to commiunicate with t
 | `*/api/emergency` | `PUT` | syncEmergency() | Reports the current emergency state to the flask server |
 | `*/api/query` | `POST` | void loop() | Constantly retrives the state of the electic motor [**stato**] from the server |
 
+## Detailed micro-controller function documentation
 
 <!-- ## Usage 
 
