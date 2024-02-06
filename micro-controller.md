@@ -1,6 +1,6 @@
 # Overview
 
-This wiki encompasses of every details of the microcontroller used for this project
+The micro controller currently makes use of HTTP protocol to commiunicate with the flask server
 
 # Hardware requirements
 
@@ -22,10 +22,10 @@ This wiki encompasses of every details of the microcontroller used for this proj
 | Esp32 digital pin | Custom name | usage |
 | :----:  | :----: | :----: |
 | pin 26  |  stato | Three phase induction motor connected via solid state relay |
-| pin ... | emergency | Sends the microcontroller to emergency mode |
-| pin ... | R-emergency | Breaks the esp32 out of the emergency state |
-| pin ... | alarm | To alert nearby technician of the emergency state |
-| pin ... | motorpb | Start and stop the motor physically |
+| pin 22 | emergency | Sends the microcontroller to emergency mode |
+| pin 23 | R-emergency | Breaks the esp32 out of the emergency state |
+| pin 14 | alarm | To alert nearby technician of the emergency state |
+| pin 27 | motorpb | Start and stop the motor physically |
 
 
 ## Usage 
