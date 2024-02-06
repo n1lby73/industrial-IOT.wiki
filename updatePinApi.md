@@ -16,8 +16,8 @@ The Update Pin State API authorizes users to securely modify microcontroller pin
 ### Request Parameters
 - **Headers:**
 
-    - **Authorization:** Bearer <JWT>
-    - **Content-Type:** application/json
+    - **Authorization:** `Bearer <ACCESS_TOKEN>`
+    - **Content-Type:** `application/json`
 
 * **Body Parameters:**
 

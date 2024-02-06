@@ -9,7 +9,7 @@ The Users API endpoint retrieves registered user details. It requires authorizat
 ### Request Parameters
 - **Headers:**
 
-    - **Authorization:** `Bearer <REFRESH_TOKEN>`
+    - **Authorization:** `Bearer <ACCESS_TOKEN>`
 
 * **Body Parameters:** None
 
@@ -53,7 +53,7 @@ The Users API endpoint retrieves registered user details. It requires authorizat
 1. **Request Method:** `GET`
 2. **Endpoint URL:** `https://industrialiot.onrender.com/api/users`
 3. **Header:**
-   `Authorization: Bearer <JWT>`
+   `Authorization: Bearer <ACCESS_TOKEN>`
 
 ### Functionality Details
 

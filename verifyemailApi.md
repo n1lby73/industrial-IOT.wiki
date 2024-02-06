@@ -17,7 +17,7 @@ The Email Verification API allows users to verify their email addresses using a 
 ### Request Parameters
 - **Headers:**
 
-  - **Content-Type:** application/json
+  - **Content-Type:** `application/json`
 
 * **Body Parameters:**
 

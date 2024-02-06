@@ -14,7 +14,7 @@ Developers have the capability to disable all trigger buttons on the homepage un
 ### Request Parameters
 - **Headers:**
 
-    - **Content-Type:** application/json
+    - **Content-Type:** `application/json`
 
 * **Body Parameters:**
 

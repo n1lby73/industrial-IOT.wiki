@@ -10,8 +10,8 @@ The Update User Role API endpoint allows authorized users with owner privileges 
 ### Request Parameters
 - **Headers:**
 
-    - **Authorization:** Bearer <JWT>
-    - **Content-Type:** application/json
+    - **Authorization:** `Bearer <ACCESS_TOKEN>`
+    - **Content-Type:** `application/json`
 
 * **Body Parameters:**
 

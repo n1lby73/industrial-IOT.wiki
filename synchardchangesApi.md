@@ -18,7 +18,7 @@ Utilizing the PUT method, it requires two key parameters: status for the new sta
 ### Request Parameters
 - **Headers:**
 
-    - **Content-Type:** application/json
+    - **Content-Type:** `application/json`
 
 * **Body Parameters:**
 

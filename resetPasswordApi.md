@@ -18,8 +18,8 @@ For scenarios where the user is not logged in or does not recall their current p
 ### Request Parameters
 - **Headers:**
 
-    - **Authorization:** Bearer <JWT> (for `PUT` method)
-    - **Content-Type:** application/json
+    - **Authorization:** `Bearer <ACCESS_TOKEN>` - (for `PUT` method only)
+    - **Content-Type:** `application/json`
 
 * **Body Parameters:**
 

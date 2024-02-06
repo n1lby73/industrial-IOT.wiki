@@ -10,8 +10,8 @@ The Pin Status API endpoint retrieves and returns the current state of a microco
 ### Request Parameters
 
 - **Headers:**
-    - **Authorization:** Bearer <JWT>
-    - **Content-Type:** application/json
+    - **Authorization:** `Bearer <ACCESS_TOKEN>`
+    - **Content-Type:** `application/json`
 
 | Parameter | Type   | Description                                    |
 |-----------|--------|------------------------------------------------|

@@ -9,8 +9,8 @@ The Logout API endpoint logs the user out of the system by invalidating the JSON
 ### Request Parameters
 
 - **Headers:**
-    - **Authorization:** Bearer <JWT>
-    - **Content-Type:** application/json
+    - **Authorization:** `Bearer <ACCESS_TOKEN>`
+    - **Content-Type:** `application/json`
 
 
 * **Body Parameters:** None
@@ -44,7 +44,7 @@ The Logout API endpoint logs the user out of the system by invalidating the JSON
 3. **Header:** 
     ```html
     {
-      Authorization: Bearer <JWT>
+      Authorization: Bearer <ACCESS_TOKEN>
       Content-Type: application/json
     }
     ````

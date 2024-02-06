@@ -135,7 +135,7 @@ The Registration API endpoint enables user registration by accepting their email
 ### Request Parameters
 
 - **Headers:**
-    - **Content-Type:** application/json
+    - **Content-Type:** `application/json`
 
 | Parameter | Type   | Description                                    |
 |-----------|--------|------------------------------------------------|

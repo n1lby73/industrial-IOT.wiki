@@ -1,6 +1,6 @@
 ### Overview
 
-The resetOutTokenApi endpoint is utilized for resetting a user's password using a token. This endpoint is specifically designed for scenarios where users are logged out or do not have an active session. It allows users to update their password by providing a token sent to their email during a password reset [request](https://industrialiot.onrender.com/api/resetpass).
+The resetOutTokenApi endpoint is utilized for resetting a user's password using a token. This endpoint is specifically designed for scenarios where users are logged out or do not have an active session. It allows users to update their password by providing a token sent to their email during a password reset [request](https://github.com/n1lby73/industrial-IOT/wiki/resetPasswordApi).
 
 ### Endpoint URL
 
@@ -10,7 +10,7 @@ The resetOutTokenApi endpoint is utilized for resetting a user's password using 
 ### Request Parameters
 - **Headers:**
 
-    - **Content-Type:** application/json
+    - **Content-Type:** `application/json`
 
 * **Body Parameters:**
 

@@ -9,8 +9,8 @@ The Delete API endpoint removes a user from the database based on their email. I
 ### Request Parameters
 
 - **Headers:**
-    - **Authorization:** Bearer <JWT>
-    - **Content-Type:** application/json
+    - **Authorization:** `Bearer <ACCESS_TOKEN>`
+    - **Content-Type:** `application/json`
 
 
 * **Body Parameters:**
@@ -78,7 +78,7 @@ The Delete API endpoint removes a user from the database based on their email. I
 3. **Header:** 
     ```json
     {
-        Authorization: Bearer <JWT>
+        Authorization: Bearer <ACCESS_TOKEN>
         Content-Type: application/json
     }
     ````
