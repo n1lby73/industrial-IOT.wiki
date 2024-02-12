@@ -1,6 +1,8 @@
 # Overview
 
-The micro controller currently makes use of HTTP protocol to commiunicate with the flask server. currently the three phase induction motor state can be manipulated physically and via the web server only
+<!-- The micro controller currently makes use of HTTP protocol to commiunicate with the flask server. currently the three phase induction motor state can be manipulated physically and via the web server only -->
+
+The ESP32 Motor Control System is a microcontroller-based project designed to control a three-phase induction motor using an ESP32 development board. The system allows both physical manipulation of the motor's state via push buttons and remote control through a Flask server using HTTP requests. The system also includes emergency handling functionality to ensure safe operation.
 
 # Hardware requirements
 
@@ -37,6 +39,37 @@ The micro controller currently makes use of HTTP protocol to commiunicate with t
 | `*/api/emergency` | `PUT` | syncEmergency() | Reports the current emergency state to the flask server |
 | `*/api/query` | `POST` | void loop() | Constantly retrives the state of the electic motor [**stato**] from the server |
 
+## Variable documentation
+
+### Global Variables
+- `dt_out`: Delay timer out. Specifies the delay time at the end of the void loop() function.
+
+- `minDt`: Minimum timer. Specifies the minimum delay time.
+
+- `wifiDt`: Delay timer for Wi-Fi connection attempts.
+
+- `motor`: Pin connected to the three-phase induction motor.
+
+- `motorPb`: Pin connected to the three-phase induction motor push button.
+
+- `emergency`: Flag indicating the emergency state of the system.
+
+- `emergencybtn`: Pin connected to the emergency push button.
+
+- `resetEmergencybtn`: Pin connected to the reset emergency push button.
+
+- `emergencyLed`: Pin connected to the emergency LED.
+
+- `pbStateOld`: Previous state of the motor control push button.
+
+- `pbStateNew`: Current state of the motor control push button.
+
+- `localMotorState`: Local state of the motor (0 - Off, 1 - On, 2 - Remote On, 3 - Remote Off).
+
+- `motorState`: State of the motor retrieved from the server.
+
+
+### Wi-Fi Configu
 ## Detailed micro-controller function documentation
 
 <!-- ## Usage 
