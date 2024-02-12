@@ -55,4 +55,4 @@ The Query API is exclusively designed for microcontroller integration, facilitat
 
 ### Additional Information
 
-For details on consumed pins and functions, [check here](https://github.com/n1lby73/industrial-IOT/wiki/micro-controller).
+For details on consumed pins and functions, [check here](https://github.com/n1lby73/industrial-IOT/wiki/micro-controller#gpio-definition).

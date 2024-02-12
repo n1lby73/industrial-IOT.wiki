@@ -101,6 +101,6 @@ Notifies connected clients when the ESP is offline, providing information about 
 
 ### Additional Information
 
-* For details on consumed pins and functions, [check here](https://github.com/n1lby73/industrial-IOT/wiki/micro-controller).
+* For details on consumed pins and functions, [check here](https://github.com/n1lby73/industrial-IOT/wiki/micro-controller#gpio-definition).
 * For more error message and causes, [check here](https://github.com/n1lby73/industrial-IOT/wiki/Before-request-endpoint#verify-email-request).
 * For other real time communication socket handler, [check here](https://github.com/n1lby73/industrial-IOT/wiki/socketIO)
